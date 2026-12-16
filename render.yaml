@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: stremio-all-in-one-legal
+    name: asian-drama-catalogue
     runtime: node
     plan: free
     buildCommand: npm install
