@@ -1,0 +1,20 @@
+name: Catalogue Add-on Check
+
+on:
+  push:
+    branches:
+      - asian-drama-catalogue
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-audit --no-fund
+      - run: npm run check
