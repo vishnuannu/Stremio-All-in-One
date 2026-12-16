@@ -4,7 +4,7 @@ const oneTouch = require("./providers/onetouch");
 const PORT = Number(process.env.PORT || 7000);
 const manifest = {
   id: "com.vishnuannu.asian-drama-catalogue",
-  version: "0.1.0",
+  version: "0.1.1",
   name: "Asian Drama Catalogue",
   description: "Browse OneTouchTV Asian drama and movie catalogue. Catalogue and metadata only; playback is not included in this version.",
   resources: ["catalog", "meta"],
